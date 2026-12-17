@@ -12,7 +12,7 @@ const List<Property> mockProperties = [
     bedrooms: 2,
     bathrooms: 1,
     type: PropertyType.apartment,
-    images: [],
+    images: ['assets/images/apartment1.jpg'],
     ownerId: '1',
   ),
 
@@ -27,7 +27,7 @@ const List<Property> mockProperties = [
     bedrooms: 4,
     bathrooms: 2,
     type: PropertyType.house,
-    images: [],
+    images: ['assets/images/house1.jpg'],
     ownerId: '2',
   ),
 
@@ -42,7 +42,7 @@ const List<Property> mockProperties = [
     bedrooms: 1,
     bathrooms: 1,
     type: PropertyType.studio,
-    images: [],
+    images: ['assets/images/studio1.jpg'],
     ownerId: '2',
   ),
 
@@ -57,7 +57,7 @@ const List<Property> mockProperties = [
     bedrooms: 3,
     bathrooms: 2,
     type: PropertyType.apartment,
-    images: [],
+    images: ['assets/images/apartment2.jpg'],
     ownerId: '1',
   ),
 
@@ -72,7 +72,7 @@ const List<Property> mockProperties = [
     bedrooms: 3,
     bathrooms: 1,
     type: PropertyType.house,
-    images: [],
+    images: ['assets/images/house2.jpg'],
     ownerId: '2',
   ),
 ];
